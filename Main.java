@@ -36,10 +36,8 @@ public class Main
         System.out.println(approxAge);
 		
 		/***** OUTPUT SECTION *****/
-         System.out.println("Julian Day Number for today's date," + " " + month + "/" + day + "/" + year + ", is" + " " + julianDayToday);
-         System.out.println();
+        System.out.println("Julian Day Number for today's date," + " " + month + "/" + day + "/" + year + ", is" + " " + julianDayToday);
         System.out.println("Julian Day Number for birthday," + " " + monthBirth + "/" + dayBirth + "/" + yearBirth + ", is" + " " + julianDayBirthday);
-          System.out.println();
         System.out.println("The difference in days is" + " " + julianDayDifference + ", which makes you approximately" + " " + approxAge + " " + "years old!");
 
   }
