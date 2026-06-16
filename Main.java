@@ -33,7 +33,7 @@ public class Main
         int julianDayBirthday = dayBirth + ((153*m2)+2)/5 + 365*y2 + ( y2 / 4) - (y2 / 100) + (y2 / 400) - 32045;
         int julianDayDifference = julianDayToday - julianDayBirthday;
         int approxAge = julianDayDifference / 365;
-        System.out.println(approxAge);
+
 		
 		/***** OUTPUT SECTION *****/
          System.out.println("Julian Day Number for today's date," + " " + month + "/" + day + "/" + year + ", is" + " " + julianDayToday);
